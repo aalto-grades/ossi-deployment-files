@@ -1,10 +1,5 @@
-# SPDX-FileCopyrightText: 2023 The Ossi Developers
-#
-# SPDX-License-Identifier: MIT
-
-# This is a Docker Compose configuration for deploying Ossi to a
-# virtual machine from the main branch. Requires correct setup work to be done
-# on the VM. Documentation for deployment is available in the aalto wiki.
+# This is a Docker Compose configuration for deploying Ossi
+# Documentation for deployment is available in the CS-IT wiki.
 
 ---
 services:
