@@ -10,7 +10,7 @@
 services:
   reverse-proxy:
     extends:
-      file: ./docker-compose-from-images.yaml
+      file: ./docker-compose.yaml
       service: reverse-proxy
     depends_on:
       - frontend
@@ -18,13 +18,13 @@ services:
 
   frontend:
     extends:
-      file: ./docker-compose-from-images.yaml
+      file: ./docker-compose.yaml
       service: frontend
     image: ghcr.io/aalto-grades/aalto-grades-frontend:canary
 
   backend:
     extends:
-      file: ./docker-compose-from-images.yaml
+      file: ./docker-compose.yaml
       service: backend
     image: ghcr.io/aalto-grades/aalto-grades-backend:canary
     environment:
@@ -32,12 +32,12 @@ services:
 
   database:
     extends:
-      file: ./docker-compose-from-images.yaml
+      file: ./docker-compose.yaml
       service: database
 
   otel-lgtm:
     extends:
-      file: ./docker-compose-from-images.yaml
+      file: ./docker-compose.yaml
       service: otel-lgtm
     volumes:
       - "./grafana_volume/data:/data"
